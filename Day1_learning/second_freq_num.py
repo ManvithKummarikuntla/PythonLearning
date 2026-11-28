@@ -1,7 +1,7 @@
 from frequency_each_number import count_frequency
 
 def second_most_freq(numbers):
-    print("===== RUNNING CURRENT FILE =====")
+
     count_dict=count_frequency(numbers)
     #second_max_freq
     largest_freq=0
@@ -23,5 +23,4 @@ def second_most_freq(numbers):
     }
 numbers = [10, 20, 10, 20, 30, 30]
 
-print(second_most_freq(numbers))
 

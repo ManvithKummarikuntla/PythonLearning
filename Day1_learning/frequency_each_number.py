@@ -1,7 +1,7 @@
 numbers = [10, 20, 10, 30, 20, 40, 10, 50, 30]
 
 def count_frequency(numbers):
-    print("RNG CURRENT FILE =====")
+
     count={}
 
     for number in numbers:
@@ -32,5 +32,5 @@ def max_freq(count):
 if __name__ == "__main__":
     freq_dict=count_frequency(numbers)
     result= max_freq(freq_dict)
-    print(result)
+ 
 
