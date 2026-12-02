@@ -1,0 +1,3 @@
+AI is growing.
+AI is useful!
+Python is useful.
