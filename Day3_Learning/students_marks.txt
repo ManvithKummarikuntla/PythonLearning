@@ -1,0 +1,10 @@
+Rahul,85
+Priya,92
+Arjun,76
+Sneha,88
+Kiran,95
+Vikram,67
+Ananya,90
+Ravi,72
+Meena,105
+John,80
